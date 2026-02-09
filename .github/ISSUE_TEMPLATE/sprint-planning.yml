@@ -1,0 +1,57 @@
+name: Sprint Planning
+description: Record a Sprint Planning ceremony
+title: "Sprint [N] — Planning Record"
+labels: ["ceremony"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Sprint Planning Record
+        This issue records the decisions made during Sprint Planning.
+        Created automatically by the `/sprintplanning` command.
+
+  - type: input
+    id: sprint-number
+    attributes:
+      label: Sprint Number
+      placeholder: "1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: sprint-goal
+    attributes:
+      label: Sprint Goal
+      description: What should be true when this sprint is complete?
+      placeholder: "User authentication is fully implemented and tested"
+    validations:
+      required: true
+
+  - type: textarea
+    id: selected-items
+    attributes:
+      label: Selected Backlog Items
+      description: Issues selected for this sprint
+      placeholder: |
+        - [ ] #12 — Implement login endpoint
+        - [ ] #13 — Add password hashing
+        - [ ] #14 — Create auth middleware
+    validations:
+      required: true
+
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Decisions
+      description: Key decisions made during planning
+      placeholder: "Decided to use JWT for auth tokens. Will skip OAuth for now."
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any additional context or considerations
+    validations:
+      required: false

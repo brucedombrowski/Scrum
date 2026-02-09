@@ -1,0 +1,65 @@
+name: Spike (Research/Investigation)
+description: Time-boxed research to reduce uncertainty or explore a technical approach
+title: "Spike: [topic]"
+labels: ["type:spike"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Spike
+        A spike is a research task to reduce uncertainty. It produces **knowledge**, not code.
+        The output is a written summary of findings, not a pull request.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Research Question
+      description: What specific question does this spike aim to answer?
+      placeholder: "Can we use X library to solve Y problem? What are the tradeoffs?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this research needed? What decision depends on the answer?
+      placeholder: "We need to choose a database for the user session store. This spike will evaluate options."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope / Boundaries
+      description: What should the spike investigate? What is out of scope?
+      placeholder: |
+        **In scope**: Evaluate Redis vs Memcached for session storage
+        **Out of scope**: Full implementation, performance benchmarking
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Expected Deliverable
+      description: What artifact should be produced?
+      placeholder: |
+        A comment on this issue summarizing:
+        - Options evaluated
+        - Pros/cons of each
+        - Recommendation with rationale
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size Estimate
+      description: How much effort should this spike take?
+      options:
+        - "S — Quick investigation (< 1 hour)"
+        - "M — Moderate research (1-3 hours)"
+        - "L — Deep investigation (3-8 hours)"
+    validations:
+      required: false

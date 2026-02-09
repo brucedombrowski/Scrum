@@ -1,0 +1,57 @@
+name: Sprint Coordination
+description: Coordination thread for an active sprint
+title: "Sprint [N] — Coordination"
+labels: ["ceremony", "sprint:active"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Sprint Coordination Thread
+        This is the single source of truth for sprint coordination.
+        Agents post claims, status updates, and blockers as comments on this issue.
+
+        **Read this issue at the start of every session to recover sprint context.**
+
+  - type: input
+    id: sprint-number
+    attributes:
+      label: Sprint Number
+      placeholder: "1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: sprint-goal
+    attributes:
+      label: Sprint Goal
+      description: The goal for this sprint
+    validations:
+      required: true
+
+  - type: textarea
+    id: sprint-backlog
+    attributes:
+      label: Sprint Backlog
+      description: Issues selected for this sprint
+      placeholder: |
+        | Issue | Title | Size | Assignee | Status |
+        |-------|-------|------|----------|--------|
+        | #12 | Implement login | M | — | Ready |
+        | #13 | Password hashing | S | — | Ready |
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+
+        ### How to Use This Issue
+
+        **Claiming an issue**: Post a comment with the issue number, your role, and your branch name.
+
+        **Status updates**: Use `/dailyscrum` to post structured status updates.
+
+        **Blockers**: Post immediately — don't wait for a daily scrum.
+
+        **Completions**: Post when your PR is merged and the issue is closed.

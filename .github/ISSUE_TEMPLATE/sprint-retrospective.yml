@@ -1,0 +1,66 @@
+name: Sprint Retrospective
+description: Record a Sprint Retrospective ceremony
+title: "Sprint [N] — Retrospective"
+labels: ["ceremony"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Sprint Retrospective Record
+        This issue records process improvements identified during the retrospective.
+        Created automatically by the `/retrospective` command.
+
+  - type: input
+    id: sprint-number
+    attributes:
+      label: Sprint Number
+      placeholder: "1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: went-well
+    attributes:
+      label: What Went Well
+      description: Things that worked effectively during this sprint
+      placeholder: |
+        - Clear acceptance criteria reduced rework
+        - Small PRs made review easier
+    validations:
+      required: true
+
+  - type: textarea
+    id: improvements
+    attributes:
+      label: What Could Be Improved
+      description: Things that could work better
+      placeholder: |
+        - Size estimates were too optimistic
+        - Coordination issue wasn't updated frequently enough
+    validations:
+      required: true
+
+  - type: textarea
+    id: action-items
+    attributes:
+      label: Action Items
+      description: Concrete improvements to apply in the next sprint
+      placeholder: |
+        | Action | Type | Priority |
+        |--------|------|----------|
+        | Add linting step to DoD | Process | High |
+        | Update CLAUDE.md with naming convention | CLAUDE.md | Medium |
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Sprint Metrics
+      description: Quantitative data about the sprint
+      placeholder: |
+        - Completion rate: X%
+        - Avg PR revisions: N
+        - Blockers encountered: N
+    validations:
+      required: false

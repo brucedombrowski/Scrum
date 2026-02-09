@@ -1,0 +1,92 @@
+[
+  {
+    "name": "type:story",
+    "color": "0075ca",
+    "description": "User story / feature request"
+  },
+  {
+    "name": "type:bug",
+    "color": "d73a4a",
+    "description": "Bug report"
+  },
+  {
+    "name": "type:spike",
+    "color": "d4c5f9",
+    "description": "Research / investigation task"
+  },
+  {
+    "name": "type:chore",
+    "color": "ededed",
+    "description": "Maintenance / infrastructure task"
+  },
+  {
+    "name": "priority:critical",
+    "color": "b60205",
+    "description": "Must be done immediately"
+  },
+  {
+    "name": "priority:high",
+    "color": "d93f0b",
+    "description": "Should be done this sprint"
+  },
+  {
+    "name": "priority:medium",
+    "color": "fbca04",
+    "description": "Should be done soon"
+  },
+  {
+    "name": "priority:low",
+    "color": "0e8a16",
+    "description": "Nice to have"
+  },
+  {
+    "name": "size:S",
+    "color": "c2e0c6",
+    "description": "Small — straightforward, well-understood"
+  },
+  {
+    "name": "size:M",
+    "color": "fef2c0",
+    "description": "Medium — some complexity, multiple files"
+  },
+  {
+    "name": "size:L",
+    "color": "f9d0c4",
+    "description": "Large — significant complexity"
+  },
+  {
+    "name": "size:XL",
+    "color": "e99695",
+    "description": "Extra large — should be decomposed"
+  },
+  {
+    "name": "status:ready",
+    "color": "0075ca",
+    "description": "Refined and ready for sprint"
+  },
+  {
+    "name": "status:in-progress",
+    "color": "fbca04",
+    "description": "Currently being worked on"
+  },
+  {
+    "name": "status:blocked",
+    "color": "d73a4a",
+    "description": "Waiting on dependency"
+  },
+  {
+    "name": "status:review",
+    "color": "d4c5f9",
+    "description": "PR submitted, awaiting review"
+  },
+  {
+    "name": "sprint:active",
+    "color": "1d76db",
+    "description": "Assigned to the current sprint"
+  },
+  {
+    "name": "ceremony",
+    "color": "5319e7",
+    "description": "Sprint ceremony issue"
+  }
+]

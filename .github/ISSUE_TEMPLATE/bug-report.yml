@@ -1,0 +1,75 @@
+name: Bug Report
+description: Report a defect in the current product
+title: "Bug: [brief description]"
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Bug Report
+        Describe the issue clearly so it can be reproduced and fixed.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? What did you expect to happen?
+      placeholder: |
+        **Expected behavior**: What should happen
+        **Actual behavior**: What actually happens
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps to reproduce the issue
+      placeholder: |
+        1. Step one
+        2. Step two
+        3. Step three
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severe is this bug?
+      options:
+        - "Critical — System broken, data loss, or security issue"
+        - "High — Major feature broken, no workaround"
+        - "Medium — Feature broken but workaround exists"
+        - "Low — Minor issue, cosmetic, or edge case"
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Relevant environment details
+      placeholder: |
+        OS: macOS 15.x
+        Node: v20.x
+        Browser: Chrome 120
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Error Output
+      description: Relevant error messages or log output
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: technical-notes
+    attributes:
+      label: Technical Notes
+      description: Suspected root cause, relevant files, or debugging notes
+    validations:
+      required: false

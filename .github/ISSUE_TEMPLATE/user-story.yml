@@ -1,0 +1,75 @@
+name: User Story
+description: A Product Backlog item describing a feature from the user's perspective
+title: "As a [user], I want [goal] so that [benefit]"
+labels: ["type:story"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## User Story
+        Describe the feature from the perspective of the user who will benefit from it.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Detailed description of the feature
+      placeholder: Provide context about what this feature does and why it's needed
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Specific, testable conditions that must be true for this story to be "Done"
+      placeholder: |
+        - [ ] Given [context], when [action], then [expected result]
+        - [ ] Given [context], when [action], then [expected result]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this relative to other backlog items?
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size Estimate
+      description: Rough complexity estimate (can be refined later)
+      options:
+        - "S — Small (straightforward, well-understood)"
+        - "M — Medium (some complexity, multiple files)"
+        - "L — Large (significant complexity)"
+        - "XL — Extra Large (should be decomposed)"
+        - "Unknown — Needs refinement"
+    validations:
+      required: false
+
+  - type: textarea
+    id: technical-notes
+    attributes:
+      label: Technical Notes
+      description: Implementation hints, constraints, or relevant context for the developer agent
+      placeholder: Files to modify, APIs to use, patterns to follow, etc.
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Other issues that must be completed before this one
+      placeholder: "Depends on #12, #15"
+    validations:
+      required: false

@@ -1,0 +1,45 @@
+# Auto-label PRs based on changed files
+# Used with actions/labeler GitHub Action
+
+docs:
+  - changed-files:
+    - any-glob-to-any-file: 'docs/**'
+
+documentation:
+  - changed-files:
+    - any-glob-to-any-file:
+      - '*.md'
+      - 'docs/**'
+
+tests:
+  - changed-files:
+    - any-glob-to-any-file:
+      - 'tests/**'
+      - '**/*.test.*'
+      - '**/*.spec.*'
+
+config:
+  - changed-files:
+    - any-glob-to-any-file:
+      - '.claude/**'
+      - '.github/**'
+      - '*.json'
+      - '*.yml'
+      - '*.yaml'
+
+templates:
+  - changed-files:
+    - any-glob-to-any-file: 'templates/**'
+
+framework:
+  - changed-files:
+    - any-glob-to-any-file:
+      - '.claude/commands/**'
+      - 'CLAUDE.md'
+      - 'launch.sh'
+
+github-templates:
+  - changed-files:
+    - any-glob-to-any-file:
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/PULL_REQUEST_TEMPLATE.md'

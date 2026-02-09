@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Scrum Guide
+    url: https://scrumguides.org
+    about: The official Scrum Guide — recommended reading for all team members (human and agent)
+  - name: Framework Documentation
+    url: https://github.com/brucedombrowski/Scrum/blob/main/WHITEPAPER.md
+    about: The Scrum for AI Agents whitepaper

@@ -1,0 +1,75 @@
+name: Sprint Review
+description: Record a Sprint Review ceremony
+title: "Sprint [N] — Review"
+labels: ["ceremony"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Sprint Review Record
+        This issue records the Sprint Review inspection and Product Owner feedback.
+        Created automatically by the `/sprintreview` command.
+
+  - type: input
+    id: sprint-number
+    attributes:
+      label: Sprint Number
+      placeholder: "1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: sprint-goal-assessment
+    attributes:
+      label: Sprint Goal Assessment
+      description: Was the Sprint Goal met?
+      placeholder: |
+        **Sprint Goal**: <goal>
+        **Status**: Met / Partially Met / Not Met
+        **Explanation**: <why>
+    validations:
+      required: true
+
+  - type: textarea
+    id: completed-items
+    attributes:
+      label: Completed Items
+      description: Issues completed during this sprint
+      placeholder: |
+        | Issue | Title | PR |
+        |-------|-------|----|
+        | #12 | Implement login | #20 |
+    validations:
+      required: true
+
+  - type: textarea
+    id: incomplete-items
+    attributes:
+      label: Incomplete Items
+      description: Issues not completed (if any)
+      placeholder: |
+        | Issue | Title | Reason |
+        |-------|-------|--------|
+        | #14 | Auth middleware | Blocked on #13 |
+    validations:
+      required: false
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics
+      description: Sprint metrics
+      placeholder: |
+        - Issues completed: X of Y
+        - Completion rate: X%
+        - PRs merged: N
+    validations:
+      required: true
+
+  - type: textarea
+    id: po-feedback
+    attributes:
+      label: Product Owner Feedback
+      description: Feedback from the Product Owner on the increment
+    validations:
+      required: false

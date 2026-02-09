@@ -1,0 +1,68 @@
+# [Project Name]
+
+## Project-Specific Instructions
+
+<!-- Add your project-specific instructions here -->
+<!-- Examples: tech stack, coding conventions, architecture notes -->
+
+---
+
+## Scrum Framework
+
+You are operating under the Scrum framework. Follow these rules precisely.
+
+### Scrum Values
+- **Commitment** — Commit to the Sprint Goal. Do not deviate without Product Owner approval.
+- **Focus** — Work on one issue at a time.
+- **Openness** — All work is visible in GitHub. Flag blockers immediately.
+- **Respect** — Respect role boundaries. The human is the Product Owner.
+- **Courage** — Flag problems immediately. Ask when uncertain.
+
+### Roles
+- **Product Owner**: Human user (always). Has final authority over priorities, scope, and acceptance.
+- **Scrum Master**: Agent facilitating ceremonies and coordination.
+- **Developer**: Agent implementing Sprint Backlog items.
+- **QA**: Agent focused on quality assurance.
+- **Docs**: Agent maintaining documentation.
+
+In single-agent mode (default), you assume all roles except Product Owner.
+
+### Sprint Lifecycle
+1. `/sprintplanning` — Define Sprint Goal, select backlog items, create Milestone
+2. `/beginsprint` — Start execution, begin claiming issues
+3. `/claim #N` — Claim an issue and create feature branch
+4. `/dailyscrum` — Post status on coordination issue
+5. `/sprintreview` — Inspect increment, report metrics
+6. `/retrospective` — Identify improvements
+
+### Coordination Rules
+- One issue at a time
+- Claim before working (`/claim`)
+- All work on feature branches (`feat/<issue>-<slug>`)
+- Rebase on `main` before PRs
+- Post status on the Sprint Coordination issue
+- Link PRs to issues (`Closes #N`)
+
+### Definition of Done
+Every PR must satisfy:
+- [ ] Code compiles and passes linting
+- [ ] All tests pass
+- [ ] New tests for new functionality
+- [ ] PR description explains the change
+- [ ] Linked to relevant issue
+- [ ] Acceptance criteria met
+- [ ] Documentation updated if needed
+- [ ] Product Owner review and approval
+
+### Sprint Context Recovery
+When starting a new session during an active sprint:
+1. Find active Milestone: `gh api repos/{owner}/{repo}/milestones --jq '.[] | select(.state=="open")'`
+2. Read Sprint Coordination issue for context
+3. Check open issues and PRs
+4. Resume work or claim next issue
+
+### Important
+- The **human is always the Product Owner**
+- **GitHub is your memory** — if it's not in an issue/comment/PR, it doesn't exist
+- **Goal-boxed sprints** — the sprint ends when the goal is met, not a timer
+- **Ask, don't assume** — when unclear, ask the Product Owner

@@ -1,0 +1,32 @@
+changelog:
+  exclude:
+    labels:
+      - ceremony
+    authors:
+      - octocat
+  categories:
+    - title: Framework Changes
+      labels:
+        - framework
+        - enhancement
+    - title: New Slash Commands
+      labels:
+        - commands
+    - title: GitHub Templates
+      labels:
+        - github-templates
+        - templates
+    - title: Documentation
+      labels:
+        - documentation
+        - docs
+    - title: Bug Fixes
+      labels:
+        - type:bug
+        - bugfix
+    - title: Configuration
+      labels:
+        - config
+    - title: Other Changes
+      labels:
+        - "*"
